@@ -20,3 +20,11 @@ html{scroll-behavior:smooth} body{font-size:17px} .question-line{font-size:1.12r
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 @media(max-width:650px){.hero{display:grid;gap:.5rem}.hero>div:first-child{display:contents}.hero>div:first-child>.kicker{order:0;margin:0}.hero>div:first-child>h1{order:1;margin:4px 0 6px;font-size:clamp(1.75rem,7vw,2.4rem)}.hero>div:first-child>.subtitle{order:2;margin:0 0 5px}.hero>.hero-art{order:3;padding:8px}.hero>div:first-child>p:not(.subtitle):not(.byline){order:4;margin:8px 0}.hero>div:first-child>.actions{order:5;margin:5px 0}.hero>div:first-child>.byline{order:6;margin:5px 0}.hero-art .figure{margin:0}.hero-art video{max-height:190px}.hero-art figcaption{font-size:.79rem}.hero .art-label{display:none}}
+
+/* V3.1: atlas de magnitudes */
+.field-atlas{background:#fff;border:1px solid #bcd6df;border-radius:16px;padding:15px;margin:1.2rem 0;box-shadow:0 8px 28px #102a4310}
+.field-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-bottom:12px}
+.field-nav button{cursor:pointer;background:#eaf3f6;border:1px solid #bed4dd;color:#102a43;font:700 1rem system-ui;border-radius:9px;padding:11px 4px;min-height:52px}
+.field-nav button span{display:block;font-size:.72rem;font-weight:600}.field-nav button[aria-pressed=true]{background:#102a43;color:white;border-color:#102a43}
+.field-display{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:22px}.field-display img{width:100%;height:auto;display:block;border-radius:12px}.field-caption h3{font-size:1.7rem;margin:.45rem 0}.field-caption p{font-size:1rem}.field-caption .btn{white-space:normal}
+@media(max-width:700px){.field-display{grid-template-columns:1fr;gap:8px}.field-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.field-nav button{min-height:48px}.field-atlas{padding:10px}.field-caption{padding:6px}.field-caption h3{font-size:1.45rem}}
